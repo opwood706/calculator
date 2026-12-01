@@ -1,3 +1,5 @@
+from fastapi import FastAPI
+app = FastAPI()
 
 # ==================================
 # 1. 사칙연산 함수
