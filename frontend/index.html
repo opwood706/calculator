@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<title>사칙연산 계산기</title>
+</head>
+<body>
+
+<h1>사칙연산 계산기</h1>
+
+<input type="number" id="num1" placeholder="첫 번째 숫자">
+
+<select id="operator">
+<option value="+">+</option>
+<option value="-">-</option>
+<option value="*">*</option>
+<option value="/">/</option>
+</select>
+
+<input type="number" id="num2" placeholder="두 번째 숫자">
+
+<button onclick="calculate()">계산하기</button>
+
+<h2>계산 결과</h2>
+<p id="result"></p>
+
+</body>
+</html>
